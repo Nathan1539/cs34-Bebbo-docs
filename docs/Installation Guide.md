@@ -1,6 +1,6 @@
-# Download application
+# Installation Guide
 
-## Installation Guide
+## Download Application
 
 1.  Identifying the system requirements, supported devices, and compatible operating systems.
 2.  Locating the Bebbo Parenting App through the Google Play Store or Apple App Store.
