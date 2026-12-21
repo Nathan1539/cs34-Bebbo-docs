@@ -1,4 +1,6 @@
-# Games
+# How to Play 
+
+This section will guide the user as to how they can navigate through the Games feature of Bebbo. 
 
 ## Overview
 
