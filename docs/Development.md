@@ -1,17 +1,18 @@
 # Your Child's Development 
 
-This section will guide the user as to how they can navigate through the Development feature of Bebbo. 
+This section guides users on how to navigate and use the Development feature of Bebbo.
 
 ## Overview
 
-<p> The development page serves as a way for the parent to track the milestones your child has achieved depending on how old they are. Each developmental phases has a child development video, advice section, milestone tracker and a set of tips from doctors.</p>
+<p> 
+The Development page allows parents to track their child's developmental milestones based on their age. Each developmental phases has a child development video, advice section, milestone tracker and a set of tips from doctors.</p>
 
 ## Child Devleopment Video and Advice Section
 
-<p> Each developmental phase of the user's child, whether in the 1st month, or 61-72nd month, is always coupled with a child development video and advice section that tells the parents what to expect and what to do to help their child during that age.</p>
+<p> Each developmental phase, ranging from the 1st month to the 61st–72nd month, includes a child development video and an advice section. These resources help parents understand what to expect and how to support their child's development at each age.</p>
 
 ## Child Development Milestones 
 
-<p> The child development milestones allows the parent/s to see how their child progresses throughout thier developmental phase. Each milestone can be ticked off by their check box, and is accompanied by video guides, and relevant games that can be viewed from the dropdown button. </p>
+<p> The Child Development Milestones section allows parents to monitor their child's progress throughout each developmental phase. Parents can mark milestones as completed using the corresponding checkboxes. Each milestone may also include video guides and relevant games accessible through a dropdown menu. </p>
 
 
