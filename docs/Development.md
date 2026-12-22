@@ -1,4 +1,6 @@
-# Development 
+# Your Child's Development 
+
+This section will guide the user as to how they can navigate through the Development feature of Bebbo. 
 
 ## Overview
 
