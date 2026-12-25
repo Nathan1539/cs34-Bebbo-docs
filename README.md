@@ -8,6 +8,7 @@
 - Use direct and relevant phrasing.
 - Avoid highfalutin, or vague wording.
 - Keep it simple without sacrificing technical accuracy.
+- Consider that the audience will be the parents or guardians using the application.
 
 ## 2. Active vs. Passive Voice
 - Use active voice as the default voice for clear and direct instructions.
