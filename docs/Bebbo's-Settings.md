@@ -29,8 +29,10 @@ Tap the menu icon (☰) at the top left, then tap **Settings**. Scroll down to f
 ### Manage notifications
 
 1. Go to **Notifications**.
-2. Turn **I want to receive notifications through Bebbo** on or off.
-3. Check or uncheck the types of notifications you want.
+
+2. Click the preferred **Notification Settings**. 
+
+<video src="../assets/Notifications.mp4" controls width="300"></video>
 
 ### Use Data Saver Mode
 
