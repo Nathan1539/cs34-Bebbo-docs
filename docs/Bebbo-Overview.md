@@ -2,6 +2,8 @@
 
 Bebbo application is a parenting app to guide parents on their child's growth, health, learning abilities, interactive games, and tips or articles for a child's upbringing.
 
+![User Interface](/assets/User%20Interface.png)
+
 ## Main Features Overview
 
 1. **Home** - The Home landing page contains general features of the Bebbo parenting app. This section allows users to access **Daily reads**, **1 month - Getting to know each other**, **Favorites**, **Chat**, **Back up your data**, **Development**, **Games**, **Advice**, and **Tools**.

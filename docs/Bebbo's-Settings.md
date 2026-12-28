@@ -2,8 +2,6 @@
 
 The Settings screen lets users control notifications, data use, content downloads, country and language, and data backup in Bebbo.
 
-
-
 ## Functions of Each Feature
 
 | Feature | Description | What it does |
@@ -26,6 +24,7 @@ The Settings screen lets users control notifications, data use, content download
 ## How to Navigate Each Feature
 
 Tap the menu icon (☰) at the top left, then tap **Settings**. Scroll down to find each section.
+
 
 ### Manage notifications
 
