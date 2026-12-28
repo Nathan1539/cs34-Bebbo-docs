@@ -2,7 +2,9 @@
 
 ## Overview
 
-The **Menu** sidebar has a shortcut of features of the Bebbo parenting app. The following features are: **Home**, **Notifications**, **Tools**, **Chat**,  **Favourites**, **Settings**, **Share**, **User guide**, and **About Bebbo**.
+The **Menu** sidebar (☰) has a shortcut of features of the Bebbo parenting app. The following features are: **Home**, **Notifications**, **Tools**, **Chat**,  **Favourites**, **Settings**, **Share**, **User guide**, and **About Bebbo**.
+
+![Menu Sidebar](/assets/Menu%20Sidebar.png)
 
 ## Home
 
