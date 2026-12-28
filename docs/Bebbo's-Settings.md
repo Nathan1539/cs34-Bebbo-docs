@@ -32,9 +32,9 @@ Tap the menu icon (☰) at the top left, then tap **Settings**. Scroll down to f
 
 2. Click the preferred **Notification Settings**. 
 
-<video src="../assets/Notifications.mp4" controls width="300"></video>
+![How to manage notifications](../assets/Notifications.gif)
 
-### Use Data Saver Mode
+### Data Saver Mode
 
 1. Go to **Data Saver Mode**.
 2. Turn on the switch to stop downloading images.
@@ -42,16 +42,23 @@ Tap the menu icon (☰) at the top left, then tap **Settings**. Scroll down to f
 ### Download content
 
 1. Go to **Download Bebbo content**.
-2. Tap **Update content** to get the latest content, or **Download all content** for offline use.
+2. Download the preferred content format of **Update content** or **Download all content**.
 
-### Change country or language
+### Country and language
 
 1. Go to **Country and language**.
 2. Tap the pencil icon.
-3. Follow the on-screen instructions.
+3. Click the **Continue** button. 
+4. Choose the preferred country.
+5. Select the preferred language.
+6. Click the **Continue** button.
 
 ### Transfer your data
 
-1. Go to **Transfer your data**.
-2. Tap **Back up your data** to save a copy.
-3. Tap **Upload saved data** to restore it.
+#### Back up your data
+1. Click **Back up your data**.
+2. Choose the preferred location of data to backup in **File Manager** or **Google Drive**.
+
+#### Upload saved data 
+1. Click **Back up your data**.
+2. Choose the preferred location of data to upload in **File Manager** or **Google Drive**.
