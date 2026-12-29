@@ -39,10 +39,14 @@ Tap the menu icon (☰) at the top left, then tap **Settings**. Scroll down to f
 1. Go to **Data Saver Mode**.
 2. Turn on the switch to stop downloading images.
 
+![Data-Saver-Mode](/assets/Data-Saver-Mode.gif)
+
 ### Download content
 
 1. Go to **Download Bebbo content**.
 2. Download the preferred content format of **Update content** or **Download all content**.
+
+![Download-Bebbo-Content](/assets/Download-Bebbo-Content.gif)
 
 ### Country and language
 
@@ -53,6 +57,9 @@ Tap the menu icon (☰) at the top left, then tap **Settings**. Scroll down to f
 5. Select the preferred language.
 6. Click the **Continue** button.
 
+
+![Country-and-language](/assets/Country%20and%20language.gif)
+
 ### Transfer your data
 
 #### Back up your data
@@ -62,3 +69,5 @@ Tap the menu icon (☰) at the top left, then tap **Settings**. Scroll down to f
 #### Upload saved data 
 1. Click **Back up your data**.
 2. Choose the preferred location of data to upload in **File Manager** or **Google Drive**.
+
+![Transfer-your-data](/assets/Transfer-your-data.gif)
