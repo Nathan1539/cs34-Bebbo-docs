@@ -8,6 +8,8 @@ The Home landing page contains general features of the Bebbo parenting app. This
 
 **Daily reads** showcases advice and games recommended to the user during that day. It enables the users to gain information and games to interact with their children. To access **Daily read**, simply select **Today's advice** or **Today's game** from the two consecutive rows.
 
+![daily reads](../assets/Dailyreads.gif)
+
 ## 1 month - Getting to know each other
 
 The **1 month - Getting to know each other** shows a video and advice about the development of a 1 month old baby for users. To access **1 month - Getting to know each other**, simply select **READ MORE** box.
